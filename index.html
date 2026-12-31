@@ -41,7 +41,8 @@
   button:hover { background: var(--ink); color: #ffffff; }
   button svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
   main { max-width: 100rem; margin: 0 auto; padding: 3.5rem clamp(1.25rem, 5.5vw, 7rem) 4rem; }
-  .intro { margin: 0 0 1.6rem; font-size: 1.15rem; }
+  ul.even { grid-template-rows: repeat(var(--rows), 1fr); }
+  .intro { margin: 0 0 1.6rem; font-size: 1.1rem; }
   ul { display: grid; grid-template: repeat(var(--rows), auto) / repeat(2, minmax(0, 1fr)); grid-auto-flow: column; gap: 0.75rem 3.5rem; margin: 0; padding-left: 1.2rem; font-size: 1.15rem; line-height: 1.45; }
   h2 { margin: 3.5rem 0 1.6rem; padding-top: 1.8rem; border-top: 3px solid var(--rule); font-size: clamp(1.8rem, 2.6vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; }
   .peek { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.2rem 2rem; }
@@ -76,10 +77,10 @@
   </div>
 </header>
 <main>
-  <ul style="--rows: 5">
+  <ul class="even" style="--rows: 5">
       <li><strong>Highly realistic rendering:</strong> metal, plastic and translucent materials, soft shadows, mirror interreflections, ray tracing (with macOS Metal)</li>
       <li><strong>Touch:</strong> rigid bodies, friction, bumps, magnets, vibration, buttons, dials and sliders</li>
-      <li><strong>Simulated physics:</strong> objects that fall, roll, swing and collide, on hinges, slides and chains, and objects that deform, such as tissue and balloons</li>
+      <li><strong>Simulated physics:</strong> objects that fall, roll, swing and collide, on hinges, slides and chains, or deform, like tissue and balloons</li>
       <li><strong>Sound:</strong> impacts, music and motors that you hear as you touch</li>
       <li><strong>Stereoscopic rendering:</strong> colour anaglyph, shutter glasses, mirror stereoscopes, and VIEWPixx 3D monitors</li>
       <li><strong>Virtual reality headsets:</strong> updated to OpenXR, the standard shared by Meta, HTC, Valve and others</li>
@@ -89,13 +90,13 @@
       <li><strong>OpenGL 4.1 and Metal:</strong> OpenGL on every system and Apple&#x27;s Metal on a Mac</li>
   </ul>
   <h2>Modules</h2>
-  <p class="intro">Ready-made parts of PyChai. You say what each should be like in a few plain settings, and the module does the rest: how it looks, feels or sounds.</p>
+  <p class="intro">Ready-made parts of PyChai. You say what each should look like in a few simple settings, how it looks, feels or sounds, and the module does the rest.</p>
   <ul style="--rows: 7">
       <li><strong>Soft body module:</strong> deformable objects such as jelly, foam, rubber and ripe fruit</li>
-      <li><strong>Particle module:</strong> render sand, soil, gravel and flour that pour, heap and slide</li>
+      <li><strong>Particle module:</strong> grains of sand, soil, gravel or flour, dry or damp, that pour, heap and slide</li>
       <li><strong>Fur module:</strong> render fur and hair, from short felt to long strands that lie down when you stroke them</li>
       <li><strong>Cloth and leather module:</strong> linen, denim, corduroy, felt and leather, on an object or as a sheet that hangs</li>
-      <li><strong>Wood module:</strong> planks, polished tops and old boards, in the wood and with the wear you choose</li>
+      <li><strong>Wood module:</strong> planks, polished worktops and old boards, in the wood and with the wear you choose</li>
       <li><strong>Stone module:</strong> marble, granite, slate, sandstone, concrete and terrazzo, each with a finish that you can feel</li>
       <li><strong>Tile and brick module:</strong> tiled surfaces, mosaics and brick walls, with joints that you can feel</li>
       <li><strong>Liquids module:</strong> water, honey, paint and slime that you can stir and spill</li>
